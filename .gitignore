@@ -1,0 +1,17 @@
+out/
+build/
+.vs/
+.vscode/
+
+# Visual Studio / MSVC build products
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.user
+
+# Local runtime configuration
+config.json
